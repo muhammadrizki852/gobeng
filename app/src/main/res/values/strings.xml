@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">GoBeng</string>
+    <string name="desc_location">Ambil lokasi</string>
+    <string name="desc_logo">Logo GoBeng</string>
+
+    <string name="splash_instruction">Ketuk ikon lokasi untuk memulai...</string>
+
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="login">LOGIN</string>
+
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+</resources>
+
