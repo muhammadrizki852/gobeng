@@ -12,15 +12,16 @@
         android:label="GoBeng"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.GoBeng">
+        android:theme="@style/Theme.Gobeng">
 
-        <!-- Activity utama / lain -->
-        <activity android:name=".LoginActivity" />
-
-        <activity android:name=".WelcomeActivity" />
+        <!-- Activity lainnya -->
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".WelcomeActivity" android:exported="false" />
 
         <!-- SplashActivity sebagai launcher -->
-        <activity android:name=".SplashActivity">
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
